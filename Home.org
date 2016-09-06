@@ -10,5 +10,5 @@ Welcome to the cogfusion wiki!
 #+END_SRC
 
 #+RESULTS:
-[[schematic.png]]
+[[https://github.com/dankessler/cogfusion/wiki/schematic.png]]
 
