@@ -43,8 +43,13 @@ Welcome to the cogfusion wiki!
 #+END_SRC
 
 #+RESULTS:
+<<<<<<< HEAD
 [[file:schematic.png]]
 
 neurovault map: contrast term (for cog atlas)
 paradigm term 
 
+=======
+[[www.google.com][https://github.com/dankessler/cogfusion/wiki/schematic.png]]
+[[https://www.google.com][file:http://www.google.com/images/srpr/logo4w.png]]
+>>>>>>> 2e4330c401fda14071a29fc30a28f5748c378af6
