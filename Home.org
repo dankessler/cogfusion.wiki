@@ -1,6 +1,6 @@
 Welcome to the cogfusion wiki!
 
-#+BEGIN_SRC dot :file schematic.png :export both
+#+BEGIN_SRC dot :file schematic.png :export results
   digraph G{
   rankdir=LR;
           node[shape=circle];
